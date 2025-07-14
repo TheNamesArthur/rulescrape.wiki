@@ -48,7 +48,7 @@
 
 - Launch the program:
   ```sh
-  ./dist/rulescrape         # If using the compiled executable
+  ./rulescrape         # If using the compiled executable
   python rulescrape.py      # If running from source
   ```
 - Set options such as booru type, tags, download limit, organization method, and skin from the interface.
